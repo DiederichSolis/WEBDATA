@@ -1,7 +1,7 @@
 # 🎉 Actualización: Integración con Datos Reales CSV
 
 ## 📊 **Datos Detectados en tu Proyecto**
-
+dff
 ### **1. train.csv**
 - **67,957 secuencias** de fingerspelling ASL
 - Columnas: `path`, `file_id`, `sequence_id`, `participant_id`, `phrase`
